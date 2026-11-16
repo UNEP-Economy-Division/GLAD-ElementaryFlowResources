@@ -1,4 +1,4 @@
-﻿Flowable,CAS No,Formula,Synonyms,Unit,Class,External Reference,Preferred,Context,Flow UUID,,,,,,,,
+﻿FlowName,CASNo,Formula,Synonyms,Unit,Class,ExternalReference,Preferred,Context,FlowUUID,AltUnit,AltUnitConversionFactor,SecondCAS,,,,,
 "sodium 2,4-dihyroxy-3,3-dimethylbutanoate",1902-01-8,,"organic;butanoicacid,2,4-dihydroxy-3,3-dimethyl-,monosodiumsalt",kg,chemical,,,emission/water/unspecified long term,049acbaf-e66f-43e9-b800-7b9f01ca478c,,,1902-01-8,,,,,
 "sodium 2,4-dihyroxy-3,3-dimethylbutanoate",1902-01-8,,"organic;butanoicacid,2,4-dihydroxy-3,3-dimethyl-,monosodiumsalt",kg,chemical,,,emission/water/fresh water,070610cd-b6a5-4fd5-b878-24cd23cbb479,,,1902-01-8,,,,,
 "sodium 2,4-dihyroxy-3,3-dimethylbutanoate",1902-01-8,,"organic;butanoicacid,2,4-dihydroxy-3,3-dimethyl-,monosodiumsalt",kg,chemical,,,emission/soil/agricultural,118f3f95-2ab6-4045-9e5f-4a613fe7cbed,,,1902-01-8,,,,,
